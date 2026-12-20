@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id" data-root="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0d">
+<title>Formulir Pengajuan Advokasi – HIMAKUM UMKT</title>
+<meta name="description" content="Isi data dan uraian kasus Anda. Setiap pengajuan mendapat nomor tiket.">
+<link rel="icon" type="image/png" href="assets/images/logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link screen-reader-text" href="#content">Lewati ke konten</a>
+
+<div class="hk-topbar">
+	Himpunan Mahasiswa Hukum — Fakultas Hukum, Universitas Muhammadiyah Kalimantan Timur
+	· <a href="tanya-jawab.html">Ajukan pertanyaan</a>
+</div>
+
+<header class="site-header">
+	<div class="hk-container">
+		<a class="site-branding" href="index.html" rel="home">
+			<span class="site-logo-mark"><img src="assets/images/logo.png" alt="Logo HIMAKUM"></span>
+			<span>
+				<p class="site-title">HIMAKUM UMKT</p>
+				<p class="site-tagline">Pusat Layanan Tanya Jawab dan Advokasi Mahasiswa Hukum</p>
+			</span>
+		</a>
+		<button class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+		<nav id="site-navigation" class="main-navigation" aria-label="Menu utama">
+			<ul id="primary-menu" class="menu"><li class="menu-item"><a href="index.html">Home</a></li><li class="menu-item menu-item-has-children"><a href="profil.html">Profil</a><ul class="sub-menu"><li class="menu-item"><a href="tentang-himakum.html">Tentang HIMAKUM</a></li><li class="menu-item"><a href="visi-dan-misi.html">Visi dan Misi</a></li><li class="menu-item"><a href="struktur-kepengurusan.html">Struktur Kepengurusan</a></li></ul></li><li class="menu-item menu-item-has-children current-menu-ancestor"><a href="layanan.html">Layanan</a><ul class="sub-menu"><li class="menu-item"><a href="tanya-jawab.html">Tanya Jawab</a></li><li class="menu-item"><a href="alur-dan-ketentuan-advokasi.html">Alur dan Ketentuan Advokasi</a></li><li class="menu-item current-menu-item"><a href="formulir-pengajuan-advokasi.html" aria-current="page">Formulir Pengajuan Advokasi</a></li></ul></li><li class="menu-item"><a href="edukasi-hukum.html">Edukasi Hukum</a></li><li class="menu-item"><a href="kegiatan.html">Kegiatan</a></li><li class="menu-item"><a href="kontak.html">Kontak</a></li><li class="menu-item menu-item-help"><a href="formulir-pengajuan-advokasi.html">Ajukan Advokasi</a></li></ul>
+		</nav>
+	</div>
+</header>
+
+<main id="content" class="site-main">
+<section class="hk-page-head hk-banner" style="background-image:url(assets/images/banners/formulir-pengajuan-advokasi.svg)"><div class="hk-container hk-banner-inner"><nav class="hk-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="layanan.html">Layanan</a> › <span>Formulir Pengajuan Advokasi</span></nav><span class="hk-badge">Layanan</span><h1>Formulir Pengajuan Advokasi</h1><p>Isi data dan uraian kasus Anda. Setiap pengajuan mendapat nomor tiket.</p></div></section><div class="hk-container hk-layout"><div><div class="entry-content" style="margin-bottom:24px"><p>Sebelum mengisi, baca <a href="alur-dan-ketentuan-advokasi.html">alur dan ketentuan advokasi</a>. Kolom bertanda <span style="color:#D81E26">*</span> wajib diisi.</p>
+<ol class="hk-steps"><li><strong>Isi formulir</strong>Lengkapi data dan uraian.</li><li><strong>Tiket</strong>Anda menerima nomor tiket.</li><li><strong>Penelaahan</strong>Pengurus menelaah.</li><li><strong>Tindak lanjut</strong>Pendampingan/rujukan.</li><li><strong>Penutupan</strong>Hasil dicatat.</li></ol></div><div class="hk-form-card">
+	<div class="hk-form-result" aria-live="polite"></div>
+	<h2>Formulir Pengajuan Advokasi</h2>
+	<form class="hk-form" data-hk-form="advokasi" novalidate>
+		<p class="hk-hp"><label>Website<input type="text" name="hk_website" tabindex="-1" autocomplete="off"></label></p>
+		<div class="row2">
+			<p><label for="hk_nama_advokasi">Nama lengkap <span class="req">*</span></label><input id="hk_nama_advokasi" type="text" name="nama" required maxlength="120"></p>
+			<p><label for="hk_nim_advokasi">NIM / Angkatan <span class="req">*</span></label><input id="hk_nim_advokasi" type="text" name="nim" required maxlength="40" placeholder="mis. 2511102432087 / 2025"></p>
+		</div>
+		<div class="row2">
+			<p><label for="hk_kontak_advokasi">Kontak (WhatsApp / email) <span class="req">*</span></label><input id="hk_kontak_advokasi" type="text" name="kontak" required maxlength="120"></p>
+			<p><label for="hk_kategori_advokasi">Kategori <span class="req">*</span></label>
+				<select id="hk_kategori_advokasi" name="kategori" required>
+					<option value="">— Pilih kategori —</option>
+					<option>Hukum Pidana</option><option>Hukum Tata Negara</option><option>Hukum Perdata</option><option>Info Kampus</option><option>Organisasi</option><option>Lainnya</option>
+				</select></p>
+		</div>
+		<p><label for="hk_uraian_advokasi">Uraian kasus <span class="req">*</span></label>
+			<textarea id="hk_uraian_advokasi" name="uraian" rows="7" required minlength="10" maxlength="5000"></textarea>
+			<small>Ceritakan kronologi singkat: apa, kapan, di mana, dan pihak yang terlibat.</small></p>
+		<p class="hk-note" style="margin:0 0 18px"><strong>Bukti pendukung (opsional):</strong> setelah mendapat nomor tiket, kirimkan lampiran (PDF, foto, atau dokumen) langsung ke pengurus melalui WhatsApp atau email dengan menyebutkan nomor tiket.</p>
+		<p><label class="hk-check"><input type="checkbox" name="setuju" value="1" required> <span>Saya menyetujui data saya digunakan untuk keperluan advokasi HIMAKUM sesuai <a href="kebijakan-privasi.html" target="_blank" rel="noopener">Kebijakan Privasi</a>.</span></label></p>
+		<button class="hk-btn hk-btn-orange" type="submit">Kirim Pengajuan Advokasi</button>
+	</form>
+	</div></div><aside class="widget-area"><section class="widget widget-help"><h2 class="widget-title">Kerahasiaan Data</h2><p style="font-size:.95rem">Data pelapor dijaga dan hanya dilihat pengurus yang berwenang. Lampiran bukti dikirim langsung ke pengurus, tidak dipublikasikan di situs.</p><a class="hk-btn hk-btn-orange" href="kebijakan-privasi.html">Kebijakan Privasi</a></section><section class="widget"><h2 class="widget-title">Baca Dulu</h2><ul><li><a href="alur-dan-ketentuan-advokasi.html">Alur dan Ketentuan Advokasi</a></li><li><a href="tanya-jawab.html">FAQ Tanya Jawab</a></li></ul></section><section class="widget" data-hk-show="wa" hidden><h2 class="widget-title">Butuh cepat?</h2><a class="hk-btn hk-wa" data-hk-link="wa" data-hk-wa-text="Halo HIMAKUM, saya ingin berkonsultasi tentang advokasi." href="#" target="_blank" rel="noopener">Chat WhatsApp</a></section></aside></div>
+</main>
+
+<footer class="site-footer">
+	<div class="hk-container">
+		<div class="footer-grid">
+			<div>
+				<h3>HIMAKUM UMKT</h3>
+				<p data-hk="heroSub">Pusat Layanan Tanya Jawab dan Advokasi Mahasiswa Hukum</p>
+				<p data-hk="alamat">Jl. Ir. H. Juanda No. 15, Samarinda</p>
+			</div>
+			<div>
+				<h3>Jelajahi</h3>
+				<ul>
+					<li><a href="tanya-jawab.html">Tanya Jawab</a></li>
+					<li><a href="edukasi-hukum.html">Edukasi Hukum</a></li>
+					<li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+					<li><a href="kontak.html">Kontak</a></li>
+				</ul>
+			</div>
+			<div>
+				<h3>Layanan</h3>
+				<ul>
+					<li><a href="tanya-jawab.html">Tanya Jawab</a></li>
+					<li><a href="alur-dan-ketentuan-advokasi.html">Alur &amp; Ketentuan Advokasi</a></li>
+					<li><a href="formulir-pengajuan-advokasi.html">Ajukan Advokasi</a></li>
+					<li data-hk-show="email" hidden><a data-hk-link="email" data-hk-text href="#"></a></li>
+				</ul>
+			</div>
+			<div>
+				<h3>Ikuti Kami</h3>
+				<ul><li data-hk-show="instagram" hidden><a data-hk-link="instagram" href="#" rel="noopener" target="_blank">Instagram</a></li><li data-hk-show="facebook" hidden><a data-hk-link="facebook" href="#" rel="noopener" target="_blank">Facebook</a></li><li data-hk-show="tiktok" hidden><a data-hk-link="tiktok" href="#" rel="noopener" target="_blank">TikTok</a></li><li data-hk-show="youtube" hidden><a data-hk-link="youtube" href="#" rel="noopener" target="_blank">YouTube</a></li></ul>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<span>&copy; <span data-hk-year>2026</span> HIMAKUM UMKT — Periode <span data-hk="periode">2026/2027</span>.</span>
+			<span><a href="kebijakan-privasi.html">Kebijakan Privasi &amp; Kerahasiaan Data</a></span>
+		</div>
+	</div>
+</footer>
+
+<a class="hk-fab-wa" data-hk-show="wa" data-hk-link="wa" data-hk-wa-text="Halo HIMAKUM UMKT, saya ingin bertanya." target="_blank" rel="noopener" hidden>💬 WhatsApp Pengurus</a>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
